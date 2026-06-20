@@ -1,0 +1,24 @@
+﻿<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:maps="clr-namespace:Microsoft.Maui.Controls.Maps;assembly=Microsoft.Maui.Controls.Maps"
+    x:Class="LocationTrackerApp.MainPage">
+
+    <VerticalStackLayout Spacing="10"
+            Padding="10">
+
+        <Button
+            Text="Track Location"
+            Clicked="TrackLocation_Clicked"/>
+
+        <Button
+            Text="Show Heat Map"
+            Clicked="ShowHeatMap_Clicked"/>
+
+        <maps:Map
+            x:Name="map"
+            HeightRequest="600"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
